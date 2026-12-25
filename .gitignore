@@ -1,0 +1,6 @@
+*.update
+*.rsrc.z
+*.bmp
+*.png
+*.img
+__pycache__/
