@@ -1,5 +1,7 @@
 # X32 Compact 4.15 stock screen lab
 
+**Update test** · The [4.13 to 4.15 comparison](UPDATE-TEST.md) covers the stock application's USB installer, SD readback, preset recall and backup restoration in QEMU. The separate physical DCP startup loader remains untested.
+
 This documents an offline test for a use case where the X32 Compact's USB port must remain free for recording and backups, while the organization logo stays on the built-in boot and lock screens. No vendor firmware, artwork, SD image, or update package is distributed here.
 
 ## Findings from firmware 4.15
